@@ -19,7 +19,7 @@ app.use("/api/jobs", jobRoutes);
 app.use("/api/applications", applicationRoutes);
 app.use("/api/users", userRoutes);
 
-const PORT = 4000;
+const PORT = process.env.PORT || 4000;
 connectDB();
 
 app.get("/", (req, res) => {
